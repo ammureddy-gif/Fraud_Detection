@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Analyze Transaction</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="form-container">
+
+<h2>Transaction Analysis</h2>
+
+<form action="/analyze" method="POST">
+
+<input
+type="number"
+name="amount"
+placeholder="Transaction Amount"
+required
+>
+
+<input
+type="text"
+name="location"
+placeholder="Location"
+required
+>
+
+<select name="device">
+
+<option>Mobile</option>
+<option>Laptop</option>
+<option>Tablet</option>
+<option>Unknown Device</option>
+
+</select>
+
+<select name="payment_method">
+
+<option>Credit Card</option>
+<option>Debit Card</option>
+<option>UPI</option>
+<option>Net Banking</option>
+
+</select>
+
+<button type="submit">
+Analyze
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
